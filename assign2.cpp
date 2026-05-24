@@ -2,8 +2,9 @@
 #include <string>     
 using namespace std;
 
-string checkResult(float average)
+string checkResult(float average) //function
  {
+  // if condition
     if (average >= 50) {
         return "PASSED ";
     } else {
@@ -11,15 +12,16 @@ string checkResult(float average)
     }
 }
 
-int main() {
-
+int main() {  //main function
+//declaration
         string name;
-        float marks[3];
-        float total, average;
+         float total, average;
         int n=3;
+        float marks[3];  //declare of array
     cout << "\t\t\n===== STUDENT RESULT MANAGEMENT SYSTEM  ======  \n" << endl;
-for(int i=1;i<=n;i++) {
+for(int i=1;i<=n;i++) {  //for loop 
     cout << "\n------ Student " << i << " ------" << endl;
+ // inputs
         cout << "Enter student name : ";
         cin>>name;
         cout << "Enter marks for Subject 1 : ";
@@ -31,8 +33,8 @@ for(int i=1;i<=n;i++) {
         total   = marks[0] + marks[1] + marks[2];
         average = total / 3;
 
-        string result = checkResult(average);
-
+        string result = checkResult(average);  //function calling
+// outputs
         cout << "\t\t\n-------- RESULT FOR  " << name << " --------" << endl;
         cout << "Subject 1 Marks : " << marks[0]        << endl;
         cout << "Subject 2 Marks : " << marks[1]        << endl;
