@@ -30,7 +30,7 @@ for(int i=1;i<=n;i++) {  //for loop
         cin >> marks[1];
         cout << "Enter marks for Subject 3 : ";
         cin >> marks[2];
-        total   = marks[0] + marks[1] + marks[2];
+        total   = marks[0] + marks[1] + marks[2];  //basic calculation
         average = total / 3;
 
         string result = checkResult(average);  //function calling
